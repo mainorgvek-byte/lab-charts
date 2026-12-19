@@ -2,5 +2,5 @@ apiVersion: v2
 name: lab-app
 description: Helm chart for lab ArgoCD application
 type: application
-version: 1.0.1
-appVersion: "1.0.1"
+version: 1.0.2
+appVersion: "1.0.2"
